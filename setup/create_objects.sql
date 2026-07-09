@@ -1,0 +1,5 @@
+CREATE CATALOG IF NOT EXISTS main;
+
+CREATE SCHEMA IF NOT EXISTS main.transit_bronze;
+CREATE SCHEMA IF NOT EXISTS main.transit_silver;
+CREATE SCHEMA IF NOT EXISTS main.transit_gold;

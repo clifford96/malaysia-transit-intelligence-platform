@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+rapidvenv/
+venv/
+.env/
+.venv/
+
+# Environment secrets
+.env
+*.env
+
+# Local OS files
+.DS_Store
+__MACOSX/
+
+# Databricks/local metadata
+.databricks/
+.ipynb_checkpoints/
+
+# Raw data / downloaded files
+data/
+*.zip
+
+# Logs
+*.log
