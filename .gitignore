@@ -1,0 +1,9 @@
+.env
+rapidvenv/
+__pycache__/
+*.pyc
+data/gtfs_static/
+target/
+dbt_packages/
+logs/
+.ipynb_checkpoints/

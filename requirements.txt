@@ -1,0 +1,8 @@
+confluent-kafka
+requests
+python-dotenv
+protobuf
+gtfs-realtime-bindings
+pandas
+dbt-core
+dbt-databricks
